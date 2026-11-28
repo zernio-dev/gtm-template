@@ -1,0 +1,456 @@
+___TERMS_OF_SERVICE___
+
+By creating or modifying this file you agree to Google Tag Manager's Community
+Template Gallery Developer Terms of Service available at
+https://developers.google.com/tag-manager/gallery-tos (or such other URL as
+Google may provide), as modified from time to time.
+
+
+
+___INFO___
+
+{
+  "type": "TAG",
+  "id": "cvt_temp_public_id",
+  "version": 1,
+  "securityGroups": [],
+  "displayName": "Zernio Tracking Tag",
+  "categories": [
+    "CONVERSIONS",
+    "ADVERTISING",
+    "ATTRIBUTION"
+  ],
+  "brand": {
+    "id": "github.com_zernio-dev",
+    "displayName": "Zernio",
+    "thumbnail": "data:image/png;base64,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"
+  },
+  "description": "Loads the Zernio tag, which sends your site's conversions server-side to Meta, Google Ads, LinkedIn, TikTok and the other ad platforms connected in Zernio. It reads GA4 dataLayer events by itself; add \"Track an event\" tags only for events your dataLayer does not have.",
+  "containerContexts": [
+    "WEB"
+  ]
+}
+
+
+
+___TEMPLATE_PARAMETERS___
+
+[
+  {
+    "type": "SELECT",
+    "name": "tagType",
+    "displayName": "Tag type",
+    "simpleValueType": true,
+    "defaultValue": "base",
+    "selectItems": [
+      {
+        "value": "base",
+        "displayValue": "Load the Zernio tag (fire on All Pages)"
+      },
+      {
+        "value": "event",
+        "displayValue": "Track an event"
+      },
+      {
+        "value": "identify",
+        "displayValue": "Identify the visitor"
+      }
+    ],
+    "help": "Start with one \"Load the Zernio tag\" tag on All Pages. The other types also load the tag if it is not on the page yet."
+  },
+  {
+    "type": "TEXT",
+    "name": "siteKey",
+    "displayName": "Site key",
+    "simpleValueType": true,
+    "help": "Your tracking site's key, from Zernio: Conversions, your site, Install. It starts with zs_.",
+    "valueHint": "zs_...",
+    "valueValidators": [
+      {
+        "type": "NON_EMPTY"
+      },
+      {
+        "type": "REGEX",
+        "args": [
+          "^\\s*zs_[A-Za-z0-9]+\\s*$"
+        ],
+        "errorMessage": "A site key starts with zs_ followed by letters and digits."
+      }
+    ]
+  },
+  {
+    "type": "SELECT",
+    "name": "eventName",
+    "displayName": "Event",
+    "simpleValueType": true,
+    "defaultValue": "Purchase",
+    "selectItems": [
+      {
+        "value": "Purchase",
+        "displayValue": "Purchase"
+      },
+      {
+        "value": "Lead",
+        "displayValue": "Lead"
+      },
+      {
+        "value": "CompleteRegistration",
+        "displayValue": "CompleteRegistration"
+      },
+      {
+        "value": "Schedule",
+        "displayValue": "Schedule"
+      },
+      {
+        "value": "Contact",
+        "displayValue": "Contact"
+      },
+      {
+        "value": "SubmitApplication",
+        "displayValue": "SubmitApplication"
+      },
+      {
+        "value": "Subscribe",
+        "displayValue": "Subscribe"
+      },
+      {
+        "value": "StartTrial",
+        "displayValue": "StartTrial"
+      },
+      {
+        "value": "ViewContent",
+        "displayValue": "ViewContent"
+      },
+      {
+        "value": "AddToCart",
+        "displayValue": "AddToCart"
+      },
+      {
+        "value": "AddToWishlist",
+        "displayValue": "AddToWishlist"
+      },
+      {
+        "value": "InitiateCheckout",
+        "displayValue": "InitiateCheckout"
+      },
+      {
+        "value": "AddPaymentInfo",
+        "displayValue": "AddPaymentInfo"
+      },
+      {
+        "value": "Search",
+        "displayValue": "Search"
+      },
+      {
+        "value": "custom",
+        "displayValue": "Custom event name"
+      }
+    ],
+    "enablingConditions": [
+      {
+        "paramName": "tagType",
+        "paramValue": "event",
+        "type": "EQUALS"
+      }
+    ],
+    "help": "Standard names are forwarded as the matching event on every ad platform. Do not track an event your dataLayer already pushes (purchase, generate_lead, sign_up...): the tag reads those by itself, and tracking both counts it twice."
+  },
+  {
+    "type": "TEXT",
+    "name": "customEventName",
+    "displayName": "Custom event name",
+    "simpleValueType": true,
+    "help": "Map it to a conversion in Zernio under your site's events.",
+    "valueHint": "BookedCall",
+    "valueValidators": [
+      {
+        "type": "NON_EMPTY"
+      }
+    ],
+    "enablingConditions": [
+      {
+        "paramName": "eventName",
+        "paramValue": "custom",
+        "type": "EQUALS"
+      }
+    ]
+  },
+  {
+    "type": "GROUP",
+    "name": "eventDetails",
+    "displayName": "Event details",
+    "groupStyle": "ZIPPY_OPEN_ON_PARAM",
+    "enablingConditions": [
+      {
+        "paramName": "tagType",
+        "paramValue": "event",
+        "type": "EQUALS"
+      }
+    ],
+    "subParams": [
+      {
+        "type": "TEXT",
+        "name": "value",
+        "displayName": "Value",
+        "simpleValueType": true,
+        "help": "In currency units, not cents.",
+        "valueHint": "49.90",
+        "valueValidators": [
+          {
+            "type": "DECIMAL"
+          }
+        ]
+      },
+      {
+        "type": "TEXT",
+        "name": "currency",
+        "displayName": "Currency",
+        "simpleValueType": true,
+        "help": "ISO 4217 code.",
+        "valueHint": "USD",
+        "valueValidators": [
+          {
+            "type": "REGEX",
+            "args": [
+              "^[A-Za-z]{3}$"
+            ],
+            "errorMessage": "A three-letter code such as USD."
+          }
+        ]
+      },
+      {
+        "type": "TEXT",
+        "name": "orderId",
+        "displayName": "Order ID",
+        "simpleValueType": true,
+        "help": "Your order or transaction id."
+      },
+      {
+        "type": "TEXT",
+        "name": "eventId",
+        "displayName": "Event ID",
+        "simpleValueType": true,
+        "help": "Send the same id from your server to POST /v1/events and the event counts once.",
+        "valueHint": "order_1234"
+      }
+    ]
+  },
+  {
+    "type": "GROUP",
+    "name": "visitor",
+    "displayName": "Visitor",
+    "groupStyle": "NO_ZIPPY",
+    "enablingConditions": [
+      {
+        "paramName": "tagType",
+        "paramValue": "identify",
+        "type": "EQUALS"
+      }
+    ],
+    "subParams": [
+      {
+        "type": "TEXT",
+        "name": "email",
+        "displayName": "Email",
+        "simpleValueType": true,
+        "help": "Hashed by Zernio before any ad platform sees it.",
+        "valueHint": "{{Email}}"
+      },
+      {
+        "type": "TEXT",
+        "name": "phone",
+        "displayName": "Phone",
+        "simpleValueType": true,
+        "help": "With country code.",
+        "valueHint": "+14155550100"
+      },
+      {
+        "type": "TEXT",
+        "name": "externalId",
+        "displayName": "User ID",
+        "simpleValueType": true,
+        "help": "Your own id for this user."
+      }
+    ]
+  }
+]
+
+
+
+___SANDBOXED_JS_FOR_WEB_TEMPLATE___
+
+const injectScript = require('injectScript');
+const callInWindow = require('callInWindow');
+const encodeUriComponent = require('encodeUriComponent');
+const makeString = require('makeString');
+const queryPermission = require('queryPermission');
+
+const siteKey = makeString(data.siteKey).trim();
+const scriptUrl = 'https://edge.zernio-edge.com/z.js?s=' + encodeUriComponent(siteKey);
+
+function present(value) {
+  return value !== undefined && value !== null && makeString(value) !== '';
+}
+
+function only(fields, keys) {
+  const kept = {};
+  keys.forEach(function (key) {
+    if (present(fields[key])) kept[key] = fields[key];
+  });
+  return kept;
+}
+
+function send() {
+  if (data.tagType === 'event') {
+    const name = data.eventName === 'custom' ? makeString(data.customEventName).trim() : data.eventName;
+    callInWindow('zernio', 'track', name, only(data, ['value', 'currency', 'orderId', 'eventId']));
+  } else if (data.tagType === 'identify') {
+    callInWindow('zernio', 'identify', only(data, ['email', 'phone', 'externalId']));
+  }
+  data.gtmOnSuccess();
+}
+
+if (queryPermission('inject_script', scriptUrl)) {
+  injectScript(scriptUrl, send, data.gtmOnFailure, 'zernio');
+} else {
+  data.gtmOnFailure();
+}
+
+
+
+
+___WEB_PERMISSIONS___
+
+[
+  {
+    "instance": {
+      "key": {
+        "publicId": "inject_script",
+        "versionId": "1"
+      },
+      "param": [
+        {
+          "key": "urls",
+          "value": {
+            "type": 2,
+            "listItem": [
+              {
+                "type": 1,
+                "string": "https://edge.zernio-edge.com/*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "clientAnnotations": {
+      "isEditedByUser": true
+    },
+    "isRequired": true
+  },
+  {
+    "instance": {
+      "key": {
+        "publicId": "access_globals",
+        "versionId": "1"
+      },
+      "param": [
+        {
+          "key": "keys",
+          "value": {
+            "type": 2,
+            "listItem": [
+              {
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "key"
+                  },
+                  {
+                    "type": 1,
+                    "string": "read"
+                  },
+                  {
+                    "type": 1,
+                    "string": "write"
+                  },
+                  {
+                    "type": 1,
+                    "string": "execute"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "zernio"
+                  },
+                  {
+                    "type": 8,
+                    "boolean": true
+                  },
+                  {
+                    "type": 8,
+                    "boolean": false
+                  },
+                  {
+                    "type": 8,
+                    "boolean": true
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "clientAnnotations": {
+      "isEditedByUser": true
+    },
+    "isRequired": true
+  }
+]
+
+
+
+___TESTS___
+
+scenarios:
+- name: Loads the tag once with the site key
+  code: |-
+    let loaded;
+    mock('injectScript', function (url, onSuccess, onFailure, cacheToken) { loaded = url + ' ' + cacheToken; onSuccess(); });
+    runCode({ tagType: 'base', siteKey: ' zs_Abc123 ' });
+    assertThat(loaded).isEqualTo('https://edge.zernio-edge.com/z.js?s=zs_Abc123 zernio');
+    assertApi('callInWindow').wasNotCalled();
+    assertApi('gtmOnSuccess').wasCalled();
+- name: Tracks a purchase after the tag loads, leaving out empty fields
+  code: |-
+    runCode({ tagType: 'event', siteKey: 'zs_Abc123', eventName: 'Purchase', value: '49.90', currency: 'EUR', orderId: '', eventId: 'order_1' });
+    assertApi('callInWindow').wasCalledWith('zernio', 'track', 'Purchase', { value: '49.90', currency: 'EUR', eventId: 'order_1' });
+    assertApi('gtmOnSuccess').wasCalled();
+- name: Tracks a custom event under its own name
+  code: |-
+    runCode({ tagType: 'event', siteKey: 'zs_Abc123', eventName: 'custom', customEventName: ' BookedCall ' });
+    assertApi('callInWindow').wasCalledWith('zernio', 'track', 'BookedCall', {});
+- name: Identifies the visitor
+  code: |-
+    runCode({ tagType: 'identify', siteKey: 'zs_Abc123', email: 'ana@example.com', phone: '' });
+    assertApi('callInWindow').wasCalledWith('zernio', 'identify', { email: 'ana@example.com' });
+- name: Fails the tag when the script does not load
+  code: |-
+    mock('injectScript', function (url, onSuccess, onFailure) { onFailure(); });
+    runCode({ tagType: 'event', siteKey: 'zs_Abc123', eventName: 'Lead' });
+    assertApi('callInWindow').wasNotCalled();
+    assertApi('gtmOnFailure').wasCalled();
+setup: |-
+  mock('injectScript', function (url, onSuccess, onFailure) { onSuccess(); });
+  mock('callInWindow', function () {});
+
+
+
+
+___NOTES___
+
+Maintained by Zernio: https://zernio.com
+
