@@ -1,0 +1,6 @@
+homepage: "https://zernio.com"
+documentation: "https://docs.zernio.com/products/server-side-tracking/install"
+versions:
+  # Latest version
+  - sha: 1c04a96ee68c87ebe4933271f65021ef2c20f540
+    changeNotes: Initial release.
