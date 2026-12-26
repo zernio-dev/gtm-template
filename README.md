@@ -19,7 +19,7 @@ The official Google Tag Manager template for [Zernio](https://zernio.com) server
 
 Do not add a **Track an event** tag for an event your dataLayer already pushes: the tag reads those by itself, and tracking both counts the event twice.
 
-To count an event once when your server also sends it, give both the same event ID: here in **Event ID**, and in `eventId` on [`POST /v1/events`](https://docs.zernio.com/conversions/send-events).
+To count an event once when your server also sends it, give both the same event ID: here in **Event ID**, and in `events[].eventId` on [`POST /v2/tracking/events`](https://zernio.com/openapi-v2.json). Send the request to `https://api.zernio.com/v2/tracking/events` with an `Idempotency-Key` header. Reuse the key on retries of that request.
 
 ## Docs
 
